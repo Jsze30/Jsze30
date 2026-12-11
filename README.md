@@ -1,6 +1,6 @@
 # Hi, I'm Jason Sze
 
-**Prev Product Manager Intern @ IBM · Computer Science + Statistics @ UIUC**
+**Building @ Finch Legal · Prev Product Manager Intern @ IBM · Computer Science + Statistics @ UIUC**
 
 I build AI systems end-to-end, taking products from zero to one and owning the full stack from UX architecture and prototyping through to implementation.
 
